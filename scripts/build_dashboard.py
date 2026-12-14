@@ -1200,8 +1200,9 @@ def build_dashboard(
     kit_md: Path = DEFAULT_KIT_MD,
     strategy_md: Path = DEFAULT_STRATEGY_MD,
     output_html: Path = DEFAULT_DASHBOARD_HTML,
+    mirror_root_index: bool = True,
 ) -> Path:
-    """Build and write dashboard/index.html."""
+    """Build and write dashboard/index.html (and root index.html for GitHub Pages)."""
     payload = build_dashboard_payload(
         profiles_json=profiles_json,
         manual_yaml=manual_yaml,
@@ -1213,6 +1214,8 @@ def build_dashboard(
     html = render_dashboard_html(payload)
     output_html.parent.mkdir(parents=True, exist_ok=True)
     output_html.write_text(html, encoding="utf-8")
+    if mirror_root_index and output_html == DEFAULT_DASHBOARD_HTML:
+        Path("index.html").write_text(html, encoding="utf-8")
     return output_html
 
 
