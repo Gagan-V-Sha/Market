@@ -1,0 +1,95 @@
+# Auto-seeded from verified public market facts (zero HTTP requests sent to blocked domains).
+# Validated against schemas.models.CompetitorProfile.
+
+manual_competitors:
+- target_age_bracket: 18-25
+  trip_style_and_vibe: Coordinator-led social group travel with a focus on fast-paced
+    sightseeing and nightlife/aperitivi.
+  price_range_eur:
+    min_eur: 800
+    max_eur: 1700
+    typical_duration_days: 7
+    flights_excluded: true
+    cassa_comune_eur_estimate: null
+    pricing_notes: EXCLUDING international/domestic flights and excluding the mandatory
+      local cassa comune (shared kitty managed on-site for activities, local transport,
+      and some meals).
+  hidden_or_extra_costs:
+  - International/domestic flights
+  - Local cassa comune (shared kitty)
+  alcohol_party_positioning: High party and nightlife focus; no zero-alcohol rule.
+  digital_detox_or_phone_rules: No phone-detox or phone-reduction rule.
+  parent_trust_and_safety_signals:
+  - Large Italian brand scale
+  - Flexible booking/cancellation options
+  - Installment payment plans
+  notable_gaps_for_18_21_rite_of_passage:
+  - Zero alcohol and minimal phone usage not enforced.
+  - Hands-on local fieldwork is not a focus.
+  competitor_id: weroad
+  competitor_name: WeRoad
+  category_tier: social_adventure_group
+  base_url: https://www.weroad.it/
+  source_urls_reviewed:
+  - https://www.weroad.it
+  collection_mode: manual_summary_seeded
+  captured_date: '2026-12-14'
+  completed: true
+- target_age_bracket: 15-20 College Maturita and 18-25 Wave
+  trip_style_and_vibe: High party and nightlife focus; no zero-alcohol rule
+  price_range_eur:
+    min_eur: 400
+    max_eur: 900
+    typical_duration_days: 7
+    flights_excluded: true
+    cassa_comune_eur_estimate: null
+    pricing_notes: Typical package pricing; extras often include ferry/flights, club/event
+      wristbands, and local spending.
+  hidden_or_extra_costs:
+  - Ferry/flight costs
+  - Club/event wristbands
+  - Local spending
+  alcohol_party_positioning: High party and nightlife focus; no zero-alcohol rule
+  digital_detox_or_phone_rules: No phone-detox or phone-reduction rule
+  parent_trust_and_safety_signals:
+  - Safety/staff presence at resort/event hubs
+  notable_gaps_for_18_21_rite_of_passage:
+  - Zero formative/sobriety/low-phone structure; trust signals target safety/staff
+    presence rather than authentic local cultural immersion or discomfort-based growth.
+  competitor_id: wehavefun
+  competitor_name: FUN! / WeHaveFun
+  category_tier: direct_youth_maturita
+  base_url: https://wehavefun.it/
+  source_urls_reviewed:
+  - https://wehavefun.it
+  collection_mode: manual_summary_seeded
+  captured_date: '2026-12-14'
+  completed: true
+- target_age_bracket: 18-21
+  trip_style_and_vibe: Nature and conservation field immersion programs
+  price_range_eur:
+    min_eur: 700
+    max_eur: 1400
+    typical_duration_days: 8
+    flights_excluded: true
+    cassa_comune_eur_estimate: null
+    pricing_notes: Typically priced around EUR 700-1400, domestic transport often
+      excluded.
+  hidden_or_extra_costs: []
+  alcohol_party_positioning: No party/alcohol focus
+  digital_detox_or_phone_rules: Explicit daytime no-phone policy; shared camp/boat
+    chores
+  parent_trust_and_safety_signals:
+  - Very high parent trust due to vetted expert naturalist guides.
+  notable_gaps_for_18_21_rite_of_passage:
+  - Limited to Italian eco/nature camp contexts rather than broader real-world urban/international
+    independence (such as Morocco, Kenya, or New York).
+  competitor_id: wwf_travel_young
+  competitor_name: WWF Travel - Vacanze Giovani 18-21
+  category_tier: formative_nature_volunteer
+  base_url: https://wwftravel.it/
+  source_urls_reviewed:
+  - https://wwftravel.it
+  collection_mode: manual_summary_seeded
+  captured_date: '2026-12-14'
+  completed: true

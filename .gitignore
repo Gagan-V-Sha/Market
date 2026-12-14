@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Ephemeral raw scraping / review dumps (must be deleted after structured JSON extraction)
+data/raw_tmp/
+tmp/
+*.raw.html
+*.raw.md
+*.raw.json
+
+# Environment & IDE
+.env
+.vscode/
+.idea/

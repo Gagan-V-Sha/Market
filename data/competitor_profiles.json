@@ -1,0 +1,154 @@
+[
+  {
+    "target_age_bracket": "18-39",
+    "trip_style_and_vibe": "Group travel with a focus on meeting new people and experiencing different cultures.",
+    "price_range_eur": {
+      "min_eur": 460,
+      "max_eur": 3560,
+      "typical_duration_days": 7,
+      "flights_excluded": false,
+      "cassa_comune_eur_estimate": null,
+      "pricing_notes": "~EUR 460-710 for 5-8d European/island packages with flight; ~EUR 1,270-3,560 for long-haul/adventure tours; optional excursions and add-ons separate."
+    },
+    "hidden_or_extra_costs": [
+      "Optional excursions and destination add-ons",
+      "Meals/personal extras not included in base club package"
+    ],
+    "alcohol_party_positioning": "Not explicitly specified in sampled pages",
+    "digital_detox_or_phone_rules": "Not explicitly specified in sampled pages",
+    "parent_trust_and_safety_signals": [
+      "Parents would likely appreciate the structured approach and the presence of a Coach who can assist with local recommendations.",
+      "However, some parents might be concerned about the lack of fixed itineraries and the freedom given to participants."
+    ],
+    "notable_gaps_for_18_21_rite_of_passage": [
+      "The trip does not explicitly promote zero-alcohol or minimal-phone policies. It emphasizes meeting new people and experiencing different cultures, but these activities could potentially be seen as distractions from a more structured formative experience.",
+      "Parents might view the lack of fixed itineraries and the freedom given to participants as less safe compared to trips with more rigid schedules."
+    ],
+    "competitor_id": "utravel",
+    "competitor_name": "Utravel",
+    "category_tier": "direct_youth_maturita",
+    "base_url": "https://www.utravel.it/",
+    "source_urls_reviewed": [
+      "https://www.utravel.it/",
+      "https://www.utravel.it/come-funziona-un-club",
+      "https://www.utravel.it/partner-carta-nazionale-giovani",
+      "https://www.utravel.it/blind/wow",
+      "https://www.utravel.it/blind/easy"
+    ],
+    "collection_mode": "automated_pass",
+    "captured_date": "2026-12-14"
+  },
+  {
+    "target_age_bracket": "Young adults / 20s-30s social cohorts (not strictly 18-21)",
+    "trip_style_and_vibe": "Social group travel for young strangers ('Viaggi di Gruppo tra Sconosciuti per Giovani') focused on peer connections and comfort-zone adventures in destinations like Sri Lanka, Bali, India, and Madeira.",
+    "price_range_eur": {
+      "min_eur": null,
+      "max_eur": null,
+      "typical_duration_days": null,
+      "flights_excluded": true,
+      "cassa_comune_eur_estimate": null,
+      "pricing_notes": "Not explicitly specified in sampled pages."
+    },
+    "hidden_or_extra_costs": [
+      "Not explicitly specified in sampled pages."
+    ],
+    "alcohol_party_positioning": "Social group vibe; zero-alcohol policy is NOT stated or enforced on the website.",
+    "digital_detox_or_phone_rules": "Phone-detox or minimal-phone rules are NOT stated on the website.",
+    "parent_trust_and_safety_signals": [
+      "Not explicitly specified in sampled pages."
+    ],
+    "notable_gaps_for_18_21_rite_of_passage": [
+      "Zero-alcohol and minimal-phone rules are not explicitly enforced.",
+      "Lacks parent-facing safety structure, tour-operator reassurance, and strict 18-21 post-maturita cohorting.",
+      "Social bonding focus rather than hands-on fieldwork or real-world challenges."
+    ],
+    "competitor_id": "vibemakers",
+    "competitor_name": "Vibemakers (provisional match for 'Vibesmake')",
+    "category_tier": "direct_youth_maturita",
+    "base_url": "https://vibemakers.travel/",
+    "source_urls_reviewed": [
+      "https://vibemakers.travel/"
+    ],
+    "collection_mode": "automated_pass",
+    "captured_date": "2026-12-14"
+  },
+  {
+    "target_age_bracket": "18-40 years",
+    "trip_style_and_vibe": "Social adventure group, self-drive with content creators as coordinators",
+    "price_range_eur": {
+      "min_eur": 1690,
+      "max_eur": 5000,
+      "typical_duration_days": 8,
+      "flights_excluded": false,
+      "cassa_comune_eur_estimate": null,
+      "pricing_notes": "All-inclusive, no hidden costs. Includes flights, activities, accommodation, insurance."
+    },
+    "hidden_or_extra_costs": [
+      "Not explicitly specified in sampled pages"
+    ],
+    "alcohol_party_positioning": "No mention of zero-alcohol or low-phone policies",
+    "digital_detox_or_phone_rules": "Not explicitly specified in sampled pages",
+    "parent_trust_and_safety_signals": [
+      "24/7 support for cancellations and flight changes.",
+      "Police annullamento included in all packages."
+    ],
+    "notable_gaps_for_18_21_rite_of_passage": [
+      "Cassa comune is not allowed, which may limit the communal experience.",
+      "Phone rules or digital detox policies are not explicitly mentioned.",
+      "The focus on adventure and self-drive might be too intense for younger travelers who prefer more structured experiences."
+    ],
+    "competitor_id": "sivola",
+    "competitor_name": "SiVola",
+    "category_tier": "social_adventure_group",
+    "base_url": "https://www.sivola.it/",
+    "source_urls_reviewed": [
+      "https://www.sivola.it/",
+      "https://www.sivola.it/faq",
+      "https://www.sivola.it/chi-siamo",
+      "https://www.sivola.it/viaggi",
+      "https://www.sivola.it/viaggi/islanda"
+    ],
+    "collection_mode": "automated_pass",
+    "captured_date": "2026-12-14"
+  },
+  {
+    "target_age_bracket": "18-40",
+    "trip_style_and_vibe": "Formative, collaborative, and community-driven. Participants are encouraged to be involved in the organization of the trip.",
+    "price_range_eur": {
+      "min_eur": 1200,
+      "max_eur": 2800,
+      "typical_duration_days": 12,
+      "flights_excluded": false,
+      "cassa_comune_eur_estimate": null,
+      "pricing_notes": "~EUR 1,200-2,800+ typical base package (often flight-inclusive), excluding mandatory local cassa comune and personal meals."
+    },
+    "hidden_or_extra_costs": [
+      "Mandatory local cassa comune managed on site",
+      "Personal meals (except main dinner where noted) and optional activity supplements (diving, sailing, volunteer projects)",
+      "Single room supplements where available"
+    ],
+    "alcohol_party_positioning": "Not explicitly specified in sampled pages. However, the focus on community-driven experiences suggests minimal emphasis on alcohol.",
+    "digital_detox_or_phone_rules": "Phone usage is not explicitly restricted but the focus on real-world interactions and community-building implies a low-phone environment.",
+    "parent_trust_and_safety_signals": [
+      "Cassa Comune system where funds are managed by a designated group member, ensuring transparency and shared responsibility.",
+      "Participants are encouraged to be involved in trip organization which promotes teamwork and trust among members."
+    ],
+    "notable_gaps_for_18_21_rite_of_passage": [
+      "The target age bracket is set at 18-40 years old, which may not cater specifically to the post-maturita (ages 18-21) demographic.",
+      "While there are community events and a focus on real-world interactions, specific activities designed for zero-alcohol, low-phone, hands-on experiences might be limited."
+    ],
+    "competitor_id": "avventure_nel_mondo",
+    "competitor_name": "Avventure nel Mondo",
+    "category_tier": "formative_nature_volunteer",
+    "base_url": "https://www.viaggiavventurenelmondo.it/",
+    "source_urls_reviewed": [
+      "https://www.viaggiavventurenelmondo.it/",
+      "https://www.viaggiavventurenelmondo.it/faq/cassa-comune",
+      "https://www.viaggiavventurenelmondo.it/faq/indice",
+      "https://www.viaggiavventurenelmondo.it/faq/formula",
+      "https://www.viaggiavventurenelmondo.it/faq/community"
+    ],
+    "collection_mode": "automated_pass",
+    "captured_date": "2026-12-14"
+  }
+]

@@ -1,0 +1,385 @@
+{
+  "generated_date": "2026-12-14",
+  "used_demo_examples": false,
+  "insight_count": 16,
+  "insights": [
+    {
+      "pain_point_category": "pricing_hidden_costs",
+      "one_line_complaint": "Unexpected hidden costs add up despite low base price.",
+      "desired_experience": "Clear pricing with no unexpected additional fees.",
+      "severity_1_to_5": 4,
+      "is_recent_2025_2026": true,
+      "competitor_name": "WeRoad",
+      "source_platform": "web_search_public",
+      "date_approx": "2026-12",
+      "rating_1_to_5": 3
+    },
+    {
+      "pain_point_category": "pricing_hidden_costs",
+      "one_line_complaint": "Unexpected extra costs reduce overall value.",
+      "desired_experience": "Clear pricing with no hidden fees.",
+      "severity_1_to_5": 4,
+      "is_recent_2025_2026": true,
+      "competitor_name": "WeRoad",
+      "source_platform": "web_search_public",
+      "date_approx": "2026-12",
+      "rating_1_to_5": 2
+    },
+    {
+      "pain_point_category": "pricing_hidden_costs",
+      "one_line_complaint": "Additional costs not clarified upfront for transport and entry fees.",
+      "desired_experience": "Clear explanation of all costs at the beginning of the trip.",
+      "severity_1_to_5": 4,
+      "is_recent_2025_2026": true,
+      "competitor_name": "WeRoad",
+      "source_platform": "web_search_public",
+      "date_approx": "2026-12",
+      "rating_1_to_5": 2
+    },
+    {
+      "pain_point_category": "pricing_hidden_costs",
+      "one_line_complaint": "Variable pricing with hidden costs and activities.",
+      "desired_experience": "Clear, fixed pricing with no surprises.",
+      "severity_1_to_5": 4,
+      "is_recent_2025_2026": true,
+      "competitor_name": "WeRoad",
+      "source_platform": "web_search_public",
+      "date_approx": "2026-12",
+      "rating_1_to_5": 4
+    },
+    {
+      "pain_point_category": "pricing_hidden_costs",
+      "one_line_complaint": "Variable common fund; additional payments required.",
+      "desired_experience": "Fixed cost structure with full refund for unused funds.",
+      "severity_1_to_5": 4,
+      "is_recent_2025_2026": true,
+      "competitor_name": "WeRoad",
+      "source_platform": "web_search_public",
+      "date_approx": "2026-12",
+      "rating_1_to_5": 2
+    },
+    {
+      "pain_point_category": "pricing_hidden_costs",
+      "one_line_complaint": "Unclear if flight costs include extras.",
+      "desired_experience": "Clear pricing with all costs included.",
+      "severity_1_to_5": 2,
+      "is_recent_2025_2026": true,
+      "competitor_name": "WeRoad",
+      "source_platform": "web_search_public",
+      "date_approx": "2026-12",
+      "rating_1_to_5": 3
+    },
+    {
+      "pain_point_category": "coordinator_dependency",
+      "one_line_complaint": "Coordination issues led to a poor tour experience.",
+      "desired_experience": "Smooth and reliable coordination throughout the trip.",
+      "severity_1_to_5": 4,
+      "is_recent_2025_2026": true,
+      "competitor_name": "SiVola",
+      "source_platform": "web_search_public",
+      "date_approx": "2026-12",
+      "rating_1_to_5": 4
+    },
+    {
+      "pain_point_category": "pricing_hidden_costs",
+      "one_line_complaint": "Unexpected costs hidden in utravel pricing.",
+      "desired_experience": "Transparent pricing with no hidden costs.",
+      "severity_1_to_5": 4,
+      "is_recent_2025_2026": true,
+      "competitor_name": "utravel",
+      "source_platform": "web_search_public",
+      "date_approx": "2026-12",
+      "rating_1_to_5": 4
+    },
+    {
+      "pain_point_category": "pricing_hidden_costs",
+      "one_line_complaint": "High common costs with unclear pricing.",
+      "desired_experience": "Transparent and upfront cost structure.",
+      "severity_1_to_5": 4,
+      "is_recent_2025_2026": true,
+      "competitor_name": "Avventure nel Mondo",
+      "source_platform": "web_search_public",
+      "date_approx": "2026-12",
+      "rating_1_to_5": 3
+    },
+    {
+      "pain_point_category": "pricing_hidden_costs",
+      "one_line_complaint": "Common fund includes hidden pressures for extras.",
+      "desired_experience": "Transparent pricing with no pressure for additional costs.",
+      "severity_1_to_5": 3,
+      "is_recent_2025_2026": true,
+      "competitor_name": "Avventure nel Mondo",
+      "source_platform": "web_search_public",
+      "date_approx": "2026-12",
+      "rating_1_to_5": 4
+    },
+    {
+      "pain_point_category": "pricing_hidden_costs",
+      "one_line_complaint": "Variable common fund costs vary by trip.",
+      "desired_experience": "Fixed transparent common fund costs for all trips.",
+      "severity_1_to_5": 3,
+      "is_recent_2025_2026": true,
+      "competitor_name": "Avventure nel Mondo",
+      "source_platform": "web_search_public",
+      "date_approx": "2026-12",
+      "rating_1_to_5": 3
+    },
+    {
+      "pain_point_category": "safety_or_organization_gap",
+      "one_line_complaint": "Additional hidden costs despite good coordinator.",
+      "desired_experience": "Clear pricing with no unexpected extra fees.",
+      "severity_1_to_5": 4,
+      "is_recent_2025_2026": true,
+      "competitor_name": "WeRoad",
+      "source_platform": "other_public_manual",
+      "date_approx": "2026-12",
+      "rating_1_to_5": 1
+    },
+    {
+      "pain_point_category": "superficial_tourist_trap",
+      "one_line_complaint": "Hidden hotel details lead to cramped accommodations.",
+      "desired_experience": "Transparent booking with clear accommodation details.",
+      "severity_1_to_5": 5,
+      "is_recent_2025_2026": true,
+      "competitor_name": "WeRoad",
+      "source_platform": "other_public_manual",
+      "date_approx": "2026-12",
+      "rating_1_to_5": 1
+    },
+    {
+      "pain_point_category": "safety_or_organization_gap",
+      "one_line_complaint": "Unsafe accommodations and last-minute arrangements.",
+      "desired_experience": "Safe, well-organized travel with flexible options.",
+      "severity_1_to_5": 5,
+      "is_recent_2025_2026": true,
+      "competitor_name": "WeRoad",
+      "source_platform": "other_public_manual",
+      "date_approx": "2026-12",
+      "rating_1_to_5": 1
+    },
+    {
+      "pain_point_category": "safety_or_organization_gap",
+      "one_line_complaint": "Late changes caused missed ryokan and dinner.",
+      "desired_experience": "Timely communication and full itinerary adherence.",
+      "severity_1_to_5": 5,
+      "is_recent_2025_2026": true,
+      "competitor_name": "WeRoad",
+      "source_platform": "other_public_manual",
+      "date_approx": "2026-12",
+      "rating_1_to_5": 1
+    },
+    {
+      "pain_point_category": "coordinator_dependency",
+      "one_line_complaint": "Endless loop with coordinator and WeRoad for post-trip survey.",
+      "desired_experience": "Direct communication without dependency on coordinators or endless loops.",
+      "severity_1_to_5": 4,
+      "is_recent_2025_2026": true,
+      "competitor_name": "WeRoad",
+      "source_platform": "other_public_manual",
+      "date_approx": "2026-12",
+      "rating_1_to_5": 1
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": 5,
+      "pain_point_category": "pricing_hidden_costs",
+      "representative_complaint": "Variable common fund; additional payments required.",
+      "desired_experiences": [
+        "Fixed cost structure with full refund for unused funds.",
+        "Transparent pricing with no pressure for additional costs.",
+        "Fixed transparent common fund costs for all trips."
+      ],
+      "competitors_affected": [
+        "Avventure nel Mondo",
+        "WeRoad"
+      ],
+      "mention_count": 3,
+      "avg_severity": 3.33,
+      "recency_multiplier": 1.5,
+      "gap_score": 14.98
+    },
+    {
+      "cluster_id": 4,
+      "pain_point_category": "pricing_hidden_costs",
+      "representative_complaint": "Variable pricing with hidden costs and activities.",
+      "desired_experiences": [
+        "Clear, fixed pricing with no surprises.",
+        "Transparent pricing with no hidden costs."
+      ],
+      "competitors_affected": [
+        "WeRoad",
+        "utravel"
+      ],
+      "mention_count": 2,
+      "avg_severity": 4.0,
+      "recency_multiplier": 1.5,
+      "gap_score": 12.0
+    },
+    {
+      "cluster_id": 10,
+      "pain_point_category": "superficial_tourist_trap",
+      "representative_complaint": "Hidden hotel details lead to cramped accommodations.",
+      "desired_experiences": [
+        "Transparent booking with clear accommodation details."
+      ],
+      "competitors_affected": [
+        "WeRoad"
+      ],
+      "mention_count": 1,
+      "avg_severity": 5.0,
+      "recency_multiplier": 1.5,
+      "gap_score": 7.5
+    },
+    {
+      "cluster_id": 11,
+      "pain_point_category": "safety_or_organization_gap",
+      "representative_complaint": "Unsafe accommodations and last-minute arrangements.",
+      "desired_experiences": [
+        "Safe, well-organized travel with flexible options."
+      ],
+      "competitors_affected": [
+        "WeRoad"
+      ],
+      "mention_count": 1,
+      "avg_severity": 5.0,
+      "recency_multiplier": 1.5,
+      "gap_score": 7.5
+    },
+    {
+      "cluster_id": 12,
+      "pain_point_category": "safety_or_organization_gap",
+      "representative_complaint": "Late changes caused missed ryokan and dinner.",
+      "desired_experiences": [
+        "Timely communication and full itinerary adherence."
+      ],
+      "competitors_affected": [
+        "WeRoad"
+      ],
+      "mention_count": 1,
+      "avg_severity": 5.0,
+      "recency_multiplier": 1.5,
+      "gap_score": 7.5
+    },
+    {
+      "cluster_id": 1,
+      "pain_point_category": "pricing_hidden_costs",
+      "representative_complaint": "Unexpected hidden costs add up despite low base price.",
+      "desired_experiences": [
+        "Clear pricing with no unexpected additional fees."
+      ],
+      "competitors_affected": [
+        "WeRoad"
+      ],
+      "mention_count": 1,
+      "avg_severity": 4.0,
+      "recency_multiplier": 1.5,
+      "gap_score": 6.0
+    },
+    {
+      "cluster_id": 2,
+      "pain_point_category": "pricing_hidden_costs",
+      "representative_complaint": "Unexpected extra costs reduce overall value.",
+      "desired_experiences": [
+        "Clear pricing with no hidden fees."
+      ],
+      "competitors_affected": [
+        "WeRoad"
+      ],
+      "mention_count": 1,
+      "avg_severity": 4.0,
+      "recency_multiplier": 1.5,
+      "gap_score": 6.0
+    },
+    {
+      "cluster_id": 3,
+      "pain_point_category": "pricing_hidden_costs",
+      "representative_complaint": "Additional costs not clarified upfront for transport and entry fees.",
+      "desired_experiences": [
+        "Clear explanation of all costs at the beginning of the trip."
+      ],
+      "competitors_affected": [
+        "WeRoad"
+      ],
+      "mention_count": 1,
+      "avg_severity": 4.0,
+      "recency_multiplier": 1.5,
+      "gap_score": 6.0
+    },
+    {
+      "cluster_id": 7,
+      "pain_point_category": "coordinator_dependency",
+      "representative_complaint": "Coordination issues led to a poor tour experience.",
+      "desired_experiences": [
+        "Smooth and reliable coordination throughout the trip."
+      ],
+      "competitors_affected": [
+        "SiVola"
+      ],
+      "mention_count": 1,
+      "avg_severity": 4.0,
+      "recency_multiplier": 1.5,
+      "gap_score": 6.0
+    },
+    {
+      "cluster_id": 8,
+      "pain_point_category": "pricing_hidden_costs",
+      "representative_complaint": "High common costs with unclear pricing.",
+      "desired_experiences": [
+        "Transparent and upfront cost structure."
+      ],
+      "competitors_affected": [
+        "Avventure nel Mondo"
+      ],
+      "mention_count": 1,
+      "avg_severity": 4.0,
+      "recency_multiplier": 1.5,
+      "gap_score": 6.0
+    },
+    {
+      "cluster_id": 9,
+      "pain_point_category": "safety_or_organization_gap",
+      "representative_complaint": "Additional hidden costs despite good coordinator.",
+      "desired_experiences": [
+        "Clear pricing with no unexpected extra fees."
+      ],
+      "competitors_affected": [
+        "WeRoad"
+      ],
+      "mention_count": 1,
+      "avg_severity": 4.0,
+      "recency_multiplier": 1.5,
+      "gap_score": 6.0
+    },
+    {
+      "cluster_id": 13,
+      "pain_point_category": "coordinator_dependency",
+      "representative_complaint": "Endless loop with coordinator and WeRoad for post-trip survey.",
+      "desired_experiences": [
+        "Direct communication without dependency on coordinators or endless loops."
+      ],
+      "competitors_affected": [
+        "WeRoad"
+      ],
+      "mention_count": 1,
+      "avg_severity": 4.0,
+      "recency_multiplier": 1.5,
+      "gap_score": 6.0
+    },
+    {
+      "cluster_id": 6,
+      "pain_point_category": "pricing_hidden_costs",
+      "representative_complaint": "Unclear if flight costs include extras.",
+      "desired_experiences": [
+        "Clear pricing with all costs included."
+      ],
+      "competitors_affected": [
+        "WeRoad"
+      ],
+      "mention_count": 1,
+      "avg_severity": 2.0,
+      "recency_multiplier": 1.5,
+      "gap_score": 3.0
+    }
+  ]
+}

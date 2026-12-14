@@ -1,0 +1,102 @@
+# Step 1 Competitor & Compliance Configuration
+# All automated HTTP checks must respect defaults.rate_limit and TDM/robots guardrails.
+
+defaults:
+  user_agent: "PostMaturitaResearchBot/0.1 (+internal-market-gap-audit; contact=research@example.invalid)"
+  request_delay_seconds: 2.5
+  request_delay_max_seconds: 3.5
+  timeout_s: 15.0
+  max_reviews_per_competitor: 120
+  review_star_filter: [1, 2, 3]
+  respect_tdm_opt_out: true
+
+competitors:
+  - id: wehavefun
+    name: "FUN! / WeHaveFun"
+    tier: direct_youth_maturita
+    base_url: "https://wehavefun.it"
+    target_urls:
+      homepage: "https://wehavefun.it/"
+      youth_18_25: "https://wehavefun.it/"
+      faq_or_safety: null # Locate exact FAQ/insurance URL during manual ToS check
+      terms_of_service: null
+      reviews_sources:
+        - "https://it.trustpilot.com/review/wehavefun.it"
+    notes: "Classic Viaggi di Maturita & youth event tours (FUN S.r.l., Parma)."
+
+  - id: utravel
+    name: "Utravel"
+    tier: direct_youth_maturita
+    base_url: "https://www.utravel.it"
+    target_urls:
+      homepage: "https://www.utravel.it/"
+      youth_18_25: "https://www.utravel.it/"
+      faq_or_safety: null # Locate exact FAQ/club safety URL during manual ToS check
+      terms_of_service: null
+      reviews_sources:
+        - "https://it.trustpilot.com/review/utravel.it"
+    notes: "Youth/Gen-Z club and adventure group travel (Utravel S.r.l. Societa Benefit)."
+
+  - id: vibemakers
+    name: "Vibemakers (provisional match for 'Vibesmake')"
+    tier: direct_youth_maturita
+    base_url: "https://vibemakers.travel"
+    target_urls:
+      homepage: "https://vibemakers.travel/"
+      youth_18_25: "https://vibemakers.travel/"
+      faq_or_safety: null # Footer links Privacy and Termini; verify exact paths manually
+      terms_of_service: null
+      reviews_sources:
+        - "https://it.trustpilot.com/review/vibemakers.travel"
+    notes: "Italian youth group travel ('viaggi di gruppo tra sconosciuti'). Confirm alias vs. 'Vibesmake'."
+
+  - id: weroad
+    name: "WeRoad"
+    tier: social_adventure_group
+    base_url: "https://www.weroad.it"
+    target_urls:
+      homepage: "https://www.weroad.it/"
+      youth_18_25: "https://www.weroad.it/viaggi-giovani"
+      faq_or_safety: null # Check Zendesk FAQ & WeRoad ToS manually
+      terms_of_service: null
+      reviews_sources:
+        - "https://it.trustpilot.com/review/weroad.it"
+    notes: "Dominant Italian social group travel operator with explicit 18-25 age cohorts."
+
+  - id: sivola
+    name: "SiVola"
+    tier: social_adventure_group
+    base_url: "https://www.sivola.it"
+    target_urls:
+      homepage: "https://www.sivola.it/"
+      youth_18_25: "https://www.sivola.it/"
+      faq_or_safety: null
+      terms_of_service: null
+      reviews_sources:
+        - "https://it.trustpilot.com/review/sivola.it"
+    notes: "Creator-led Italian group adventure travel."
+
+  - id: wwf_travel_young
+    name: "WWF Travel - Vacanze Giovani 18-21"
+    tier: formative_nature_volunteer
+    base_url: "https://wwftravel.it"
+    target_urls:
+      homepage: "https://wwftravel.it/"
+      youth_18_25: "https://wwftravel.it/vacanzeragazzi/young/"
+      faq_or_safety: null
+      terms_of_service: null
+      reviews_sources: []
+    notes: "Parent-trusted 18-21 nature, trekking, and marine citizen-science trips."
+
+  - id: avventure_nel_mondo
+    name: "Avventure nel Mondo"
+    tier: formative_nature_volunteer
+    base_url: "https://www.viaggiavventurenelmondo.it"
+    target_urls:
+      homepage: "https://www.viaggiavventurenelmondo.it/"
+      youth_18_25: "https://www.viaggiavventurenelmondo.it/"
+      faq_or_safety: null # Locate Viaggi Volunteer & cassa comune rules manually
+      terms_of_service: null
+      reviews_sources:
+        - "https://it.trustpilot.com/review/viaggiavventurenelmondo.it"
+    notes: "Historic raw expedition travel operator with cassa comune and Viaggi Volunteer programs."
